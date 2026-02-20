@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>С Днём Рождения, Кана 🎂</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        background: linear-gradient(135deg, #ffb6c1, #ffe4e1);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Arial, sans-serif;
+        overflow: hidden;
+    }
+
+    .card {
+        background: white;
+        padding: 40px;
+        border-radius: 25px;
+        text-align: center;
+        width: 90%;
+        max-width: 500px;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        animation: pop 1s ease;
+    }
+
+    h1 {
+        color: #ff4f81;
+        animation: pulse 2s infinite;
+    }
+
+    p {
+        font-size: 18px;
+        color: #444;
+    }
+
+    .heart {
+        font-size: 40px;
+        margin: 10px 0;
+        animation: float 3s infinite;
+    }
+
+    a.link {
+        display: inline-block;
+        padding: 10px 20px;
+        background: #ff4f81;
+        color: white;
+        text-decoration: none;
+        border-radius: 20px;
+        font-size: 18px;
+        box-shadow: 0 5px 15px rgba(255,79,129,0.4);
+        transition: transform 0.2s;
+        margin-top: 20px;
+    }
+
+    a.link:hover {
+        transform: scale(1.1);
+    }
+
+    @keyframes pop {
+        0% { transform: scale(0); }
+        100% { transform: scale(1); }
+    }
+
+    @keyframes pulse {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.05); }
+        100% { transform: scale(1); }
+    }
+
+    @keyframes float {
+        0% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+        100% { transform: translateY(0); }
+    }
+
+    .floating-heart {
+        position: absolute;
+        font-size: 25px;
+        animation: fly 4s linear forwards;
+    }
+
+    @keyframes fly {
+        0% {
+            transform: translateY(0);
+            opacity: 1;
+        }
+        100% {
+            transform: translateY(-100vh);
+            opacity: 0;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>С Днём Рождения, Кана! 🎉</h1>
+    <div class="heart">💖</div>
+
+    <p>
+        Желаю тебе счастья, улыбок и тёплых моментов 💕  
+        Пусть каждый день будет наполнен радостью и любовью!
+		Ты не представляешь, как много значит твоя поддержка в трудные временя, ценю это больше всего
+    </p>
+
+    <!-- Ссылка -->
+    <a href="#" class="link" onclick="startLove()">Поймай сердечки 💖</a>
+
+    <div class="from">
+        С любовью, Мансур 💌
+    </div>
+</div>
+
+<script>
+function startLove() {
+    // Создаём 20 летающих сердечек
+    for (let i = 0; i < 20; i++) {
+        let heart = document.createElement("div");
+        heart.className = "floating-heart";
+        heart.innerText = "💗";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.bottom = "0";
+        heart.style.animationDuration = (Math.random() * 2 + 3) + "s";
+        document.body.appendChild(heart);
+
+        setTimeout(() => heart.remove(), 4000); // убираем через 4 секунды
+    }
+
+    // Перенаправляем через 4 секунды на Roblox
+    setTimeout(() => {
+        window.location.href = "https://www.roblox.com/users/10327937756/profile";
+    }, 4000);
+}
+</script>
+
+</body>
+</html>
